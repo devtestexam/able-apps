@@ -1,200 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Able Apps</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f9f9f9;
-        }
-        
-        header {
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
-        
-        header h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-        }
-        
-        header p {
-            font-size: 1.1em;
-            opacity: 0.9;
-        }
-        
-        .container {
-            max-width: 900px;
-            margin: 40px auto;
-            padding: 20px;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
-        }
-        
-        .content {
-            line-height: 1.8;
-            color: #555;
-        }
-        
-        h2 {
-            color: #667eea;
-            margin-top: 30px;
-            margin-bottom: 15px;
-            font-size: 1.5em;
-            border-bottom: 2px solid #667eea;
-            padding-bottom: 10px;
-        }
-        
-        h3 {
-            color: #764ba2;
-            margin-top: 20px;
-            margin-bottom: 10px;
-            font-size: 1.1em;
-        }
-        
-        p {
-            margin-bottom: 15px;
-            text-align: justify;
-        }
-        
-        ul, ol {
-            margin-left: 30px;
-            margin-bottom: 15px;
-        }
-        
-        li {
-            margin-bottom: 8px;
-        }
-        
-        .last-updated {
-            text-align: center;
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #ddd;
-            color: #999;
-            font-size: 0.9em;
-        }
-        
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #999;
-            font-size: 0.9em;
-        }
-        
-        a {
-            color: #667eea;
-            text-decoration: none;
-        }
-        
-        a:hover {
-            text-decoration: underline;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Able Apps</title>
+<style>
+  :root{
+    --ink:#1b1f23;
+    --muted:#5a6169;
+    --line:#e7e6e2;
+    --bg:#ffffff;
+    --accent:#2f6f5e;
+    --accent-soft:#eaf3f0;
+    --max:860px;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.65;
+    font-size:16px;
+  }
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;}
+
+  header.site{
+    border-bottom:1px solid var(--line);
+    position:sticky;
+    top:0;
+    background:rgba(255,255,255,0.96);
+    backdrop-filter:blur(6px);
+    z-index:10;
+  }
+  .site-inner{
+    max-width:1100px;
+    margin:0 auto;
+    padding:14px 24px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:24px;
+  }
+  .brand img{height:36px;display:block;}
+  nav.primary ul{
+    list-style:none;
+    display:flex;
+    gap:22px;
+    margin:0;
+    padding:0;
+    flex-wrap:wrap;
+  }
+  nav.primary a{
+    color:var(--ink);
+    font-size:14px;
+    font-weight:500;
+  }
+  nav.primary a.current{color:var(--accent);}
+
+  main{
+    max-width:var(--max);
+    margin:0 auto;
+    padding:56px 24px 80px;
+  }
+
+  .eyebrow{
+    text-transform:uppercase;
+    letter-spacing:.12em;
+    font-size:12px;
+    color:var(--accent);
+    font-weight:700;
+    margin:0 0 10px;
+  }
+  h1{
+    font-size:2.1rem;
+    margin:0 0 6px;
+    letter-spacing:-0.01em;
+  }
+  .updated{
+    color:var(--muted);
+    font-size:14px;
+    margin-bottom:36px;
+  }
+
+  .intro{
+    background:var(--accent-soft);
+    border:1px solid #d8e8e2;
+    border-radius:10px;
+    padding:20px 22px;
+    margin-bottom:40px;
+    font-size:15px;
+    color:#31463f;
+  }
+
+  h2{
+    font-size:1.25rem;
+    margin:44px 0 12px;
+    padding-bottom:8px;
+    border-bottom:1px solid var(--line);
+  }
+  h3{
+    font-size:1.02rem;
+    margin:24px 0 8px;
+  }
+  p{margin:0 0 14px;color:#2b2f33;}
+  ul{margin:0 0 14px;padding-left:20px;color:#2b2f33;}
+  li{margin-bottom:8px;}
+
+  .toc{
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:18px 22px;
+    margin-bottom:40px;
+  }
+  .toc p.label{
+    margin:0 0 10px;
+    font-weight:700;
+    font-size:13px;
+    text-transform:uppercase;
+    letter-spacing:.08em;
+    color:var(--muted);
+  }
+  .toc ol{
+    margin:0;
+    padding-left:18px;
+    columns:2;
+    gap:24px;
+  }
+  .toc li{font-size:14px;margin-bottom:6px;}
+
+  .contact-box{
+    margin-top:12px;
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:18px 22px;
+    font-size:14.5px;
+  }
+
+  footer.site{
+    border-top:1px solid var(--line);
+    margin-top:40px;
+  }
+  .footer-inner{
+    max-width:1100px;
+    margin:0 auto;
+    padding:30px 24px;
+    display:flex;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:space-between;
+    gap:16px;
+    font-size:13px;
+    color:var(--muted);
+  }
+  .footer-inner nav ul{
+    list-style:none;
+    display:flex;
+    gap:16px;
+    padding:0;
+    margin:0;
+    flex-wrap:wrap;
+  }
+
+  @media (max-width:640px){
+    nav.primary ul{display:none;}
+    .toc ol{columns:1;}
+    h1{font-size:1.7rem;}
+  }
+</style>
 </head>
 <body>
-    <header>
-        <h1>Privacy Policy</h1>
-        <p>Able Apps - Your Privacy Matters</p>
-    </header>
-    
-    <div class="container">
-        <div class="content">
-            <h2>1. Introduction</h2>
-            <p>
-                Welcome to Able Apps ("we," "us," "our," or "Company"). We are committed to protecting your privacy and ensuring you have a positive experience on our website and services. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you use our services.
-            </p>
-            
-            <h2>2. Information We Collect</h2>
-            <p>We may collect information about you in a variety of ways. The information we may collect on the site includes:</p>
-            
-            <h3>Personal Data</h3>
-            <ul>
-                <li>Name and Email Address</li>
-                <li>Phone Number</li>
-                <li>Mailing Address</li>
-                <li>Login Credentials</li>
-                <li>Payment Information</li>
-                <li>User Preferences</li>
-            </ul>
-            
-            <h3>Automatic Data</h3>
-            <ul>
-                <li>IP Address</li>
-                <li>Browser Type and Version</li>
-                <li>Device Information</li>
-                <li>Pages Visited</li>
-                <li>Time and Date of Access</li>
-                <li>Cookies and Tracking Data</li>
-            </ul>
-            
-            <h2>3. Use of Your Information</h2>
-            <p>Having accurate information about you permits us to provide you with a smooth, efficient, and customized experience. Specifically, we may use information collected about you via the site to:</p>
-            <ul>
-                <li>Provide and improve our services</li>
-                <li>Process your transactions and send related information</li>
-                <li>Email regarding your account</li>
-                <li>Fulfill and manage purchases, orders, and payments</li>
-                <li>Generate and analyze internal reports about our services</li>
-                <li>Personalize your user experience</li>
-                <li>Monitor and analyze trends, usage, and activities</li>
-                <li>Notify you of updates to our services</li>
-            </ul>
-            
-            <h2>4. Disclosure of Your Information</h2>
-            <p>We may share information we have collected about you in certain situations:</p>
-            
-            <h3>By Law or to Protect Rights</h3>
-            <p>
-                If we believe the release of information about you is necessary to comply with the law, enforce our site policies, or protect ours or others' rights, property, and safety.
-            </p>
-            
-            <h3>Third-Party Service Providers</h3>
-            <p>
-                We may share your information with third-party service providers who assist us in operating our website and conducting our business, subject to those third parties agreeing to keep this information confidential.
-            </p>
-            
-            <h2>5. Security of Your Information</h2>
-            <p>
-                We use administrative, technical, and physical security measures to protect your personal information. However, perfect security cannot be guaranteed on the Internet. While we strive to protect your personal information, we cannot guarantee its absolute security.
-            </p>
-            
-            <h2>6. Contact Us</h2>
-            <p>
-                If you have questions or comments about this Privacy Policy, please contact us at:
-            </p>
-            <ul>
-                <li>Email: privacy@ableapps.com</li>
-                <li>Address: Your Company Address</li>
-                <li>Phone: Your Phone Number</li>
-            </ul>
-            
-            <h2>7. Changes to This Privacy Policy</h2>
-            <p>
-                We reserve the right to make changes to this Privacy Policy at any time and for any reason. We will alert you about any changes by updating the "Last Updated" date of this Privacy Policy. Any changes or modifications will be effective immediately upon posting to the site, and you waive the right to receive specific notice of each such change or modification.
-            </p>
-            
-            <div class="last-updated">
-                <p><strong>Last Updated:</strong> July 19, 2026</p>
-            </div>
-        </div>
-    </div>
-    
-    <footer>
-        <p>&copy; 2026 Able Apps. All rights reserved.</p>
-    </footer>
+
+<header class="site">
+  <div class="site-inner">
+    <a class="brand" href="https://able-apps.com/" aria-label="Able Apps home">
+      <img src="https://able-apps.com/wp-content/uploads/2019/10/coachable-logo.png" alt="Coachable logo">
+    </a>
+  </div>
+</header>
+
+<main>
+  <p class="eyebrow">Legal</p>
+  <h1>Privacy Policy</h1>
+  <p class="updated">Last updated: July 2026</p>
+
+  <div class="intro">
+    This Privacy Policy explains what information Coachable, provided by <strong>able Inc.</strong>, collects when you use the Coachable service, how that information is used and shared, and the choices you have about it. It should be read alongside our <a href="https://able-apps.com/pages/terms/">Terms of Use</a>.
+  </div>
+
+  <div class="toc">
+    <p class="label">On this page</p>
+    <ol>
+      <li><a href="#collect">Information we collect</a></li>
+      <li><a href="#device">Device information</a></li>
+      <li><a href="#use">How we use information</a></li>
+      <li><a href="#share">How information is shared</a></li>
+      <li><a href="#manage">Managing and deleting your data</a></li>
+      <li><a href="#legal">Legal requests and preventing harm</a></li>
+      <li><a href="#minors">Privacy for young athletes</a></li>
+      <li><a href="#security">Data security</a></li>
+      <li><a href="#rights">Your rights and choices</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+  </div>
+
+  <h2 id="collect">1. Information we collect</h2>
+  <p>Coachable acts as a facilitator between registered coaches and athletes. We only request information that is needed to operate the service and connect coaches with athletes for training and analysis.</p>
+  <h3>Information you provide</h3>
+  <ul>
+    <li>Account and profile details you enter when you sign up, such as your name, sport, and experience level.</li>
+    <li>Content you create or share, including messages, training videos, and images submitted for coaching analysis, along with associated metadata (such as when a file was created).</li>
+    <li>Payment-related details when you make or receive a coaching payment — see the payments note below.</li>
+  </ul>
+  <h3>Information generated by your use of the app</h3>
+  <ul>
+    <li>Your connections — the coaches, athletes, and teams you interact with.</li>
+    <li>Usage activity — the features you use, actions you take, and timing/frequency of your sessions.</li>
+    <li>Content that others share about you, such as messages sent to you or video submitted for your analysis.</li>
+  </ul>
+  <h3>Payments</h3>
+  <p>Coaching payments are processed through <strong>Stripe's</strong> secure payment platform. Coachable does not access or store your full card or payment credentials — we only receive limited transaction details from Stripe, such as which athlete and coach profile were involved and the agreed payment amount.</p>
+
+  <h2 id="device">2. Device information</h2>
+  <p>To keep the app working smoothly and securely across the devices you use, we may collect:</p>
+  <ul>
+    <li>Device attributes — operating system, hardware/software version, battery, storage, and app version.</li>
+    <li>Device signals — general behaviors like whether the app is active in the foreground, used to help distinguish real users from automated activity.</li>
+    <li>Identifiers — device and account identifiers used to keep your experience consistent across sessions.</li>
+    <li>Network information — general connection details such as approximate IP-based location, language, and time zone.</li>
+    <li>Cookie data, where applicable, for functionality and preference storage.</li>
+  </ul>
+
+  <h2 id="use">3. How we use information</h2>
+  <ul>
+    <li><strong>Operate and personalize the service</strong> — matching athletes with relevant coaches and tailoring the experience to your sport and skill level.</li>
+    <li><strong>Improve Coachable</strong> — testing, troubleshooting, and researching new features.</li>
+    <li><strong>Keep the community safe</strong> — verifying accounts, detecting abuse or fraudulent behavior, and enforcing our Terms and Community Guidelines.</li>
+    <li><strong>Communicate with you</strong> — service updates, policy changes, and responses to your inquiries.</li>
+    <li><strong>Measurement and analytics</strong> — understanding, in aggregate, how the service is used so we can support coaches, athletes, and our own product decisions.</li>
+  </ul>
+  <p>We do not sell your personal information to third parties.</p>
+
+  <h2 id="share">4. How information is shared</h2>
+  <h3>With other users</h3>
+  <p>Your public profile information is visible to other users so that athletes can find and evaluate coaches. Messages and shared content are visible to the people you choose to communicate with.</p>
+  <h3>With service providers</h3>
+  <p>We share limited information with vendors who help us run the service — for example, hosting infrastructure, payment processing (Stripe), and customer support tooling. These providers are contractually restricted from using your data for anything beyond the service they perform for us.</p>
+  <h3>Within able Inc.</h3>
+  <p>Coachable may share infrastructure and limited information with other able Inc. products for safety and consistency purposes, such as identifying accounts that violate policies across products.</p>
+  <h3>Law enforcement</h3>
+  <p>We disclose information to law enforcement or regulators when required by valid legal process, or where we have a good-faith belief it's necessary to prevent fraud, harm, or violations of our policies — see the section below.</p>
+
+  <h2 id="manage">5. Managing and deleting your data</h2>
+  <ul>
+    <li>You can access, update, or correct your profile information at any time from your account settings.</li>
+    <li>You may deactivate your account temporarily, or delete it permanently. Deleting your account removes content you've posted; content you previously sent to others may still be visible to them.</li>
+    <li>We retain data only as long as needed to provide the service, comply with legal obligations, or resolve disputes, whichever is longer.</li>
+  </ul>
+
+  <h2 id="legal">6. Legal requests and preventing harm</h2>
+  <p>We may access, preserve, or share information in response to a valid legal request (such as a subpoena or court order), or where we have a good-faith belief it's necessary to detect and prevent fraud, protect the safety of our users, or prevent imminent harm. Information tied to an active legal or safety investigation may be retained longer than our standard retention period.</p>
+
+  <h2 id="minors">7. Privacy for young athletes</h2>
+  <p>Athletes under 13 may only use Coachable with a parent or guardian creating and monitoring the profile on their behalf. Because Coachable connects adult coaches with athletes who may be minors, we follow applicable child-protection obligations, including reasonable procedures to limit unsupervised one-on-one interactions and a built-in Report Abuse function available to all users. Reports involving a minor are prioritized for review, and confirmed violations are referred to the appropriate authorities where warranted.</p>
+
+  <h2 id="security">8. Data security</h2>
+  <p>We use technical and operational safeguards — including access controls, encrypted storage for messages and video content, and background screening for employees with data access — to help protect your information. Messaging and video content exchanged between coaches and athletes is stored securely and is not disclosed except where legally compelled. If a data breach affecting your information occurs, we will notify affected users, generally within 24 hours of confirming the incident, and take steps to contain and remediate it.</p>
+
+  <h2 id="rights">9. Your rights and choices</h2>
+  <p>Depending on where you live, you may have rights to access, correct, port, or delete the personal information we hold about you. California residents can learn more about their rights under the CCPA at the California Attorney General's <a href="https://oag.ca.gov/privacy/ccpa" target="_blank" rel="noopener">CCPA privacy page</a>. To exercise any of these rights, contact us using the details below.</p>
+
+  <h2 id="changes">10. Changes to this policy</h2>
+  <p>We may update this Privacy Policy from time to time to reflect changes to Coachable or applicable law. Where required, we'll notify you in advance and give you the chance to review changes before they take effect. Continued use of Coachable after an update means you accept the revised policy.</p>
+
+  <h2 id="contact">11. Contact us</h2>
+  <div class="contact-box">
+    <p style="margin-bottom:6px;"><strong>able Inc.</strong><br>
+    ATTN: Privacy Operations<br>
+    161 Sandefur Rd., Houston, GA 31047</p>
+    <p style="margin-bottom:0;">Or reach us through the <a href="https://able-apps.com/contact-us/">Contact Us</a> page on our website.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="footer-inner">
+    <span>© 2026 Able Apps. All rights reserved.</span>
+    <nav>
+      <ul>
+        <li><a href="https://able-apps.com/pages/terms/">Terms of Use</a></li>
+        <li><a href="https://able-apps.com/pages/privacy-policy/">Privacy Policy</a></li>
+        <li><a href="https://able-apps.com/pages/faq/">FAQ</a></li>
+        <li><a href="https://able-apps.com/contact-us/">Contact Us</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
 </body>
 </html>
